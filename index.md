@@ -1,6 +1,6 @@
 # Pacific Honda
 
-Honda dealership in BC. AI-readable inventory mirror, about 1370 vehicles.
+Honda dealership in North Vancouver. AI-readable inventory mirror, about 1349 vehicles.
 
 - Official website: https://www.pacifichonda.ca
 - Used vehicles: https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/

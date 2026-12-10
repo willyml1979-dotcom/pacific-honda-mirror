@@ -1,7 +1,7 @@
 {
   "dealership": "Pacific Honda",
-  "generated_at": "2026-12-09T22:11:16",
-  "vehicle_count": 1349,
+  "generated_at": "2026-12-10T13:16:16",
+  "vehicle_count": 1367,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -6044,6 +6044,12 @@
     },
     {
       "name": "Accord Hybrid TOURING2026 Honda",
+      "vin": "1HGCY2F83TA801777",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/b406245e925e.html",
+      "condition": "new"
+    },
+    {
+      "name": "Accord Hybrid TOURING2026 Honda",
       "vin": "1HGCY2F85TA801831",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/75baf79828e6.html",
       "condition": "new"
@@ -6092,12 +6098,6 @@
     },
     {
       "name": "Accord Hybrid TOURING2026 Honda",
-      "vin": "1HGCY2F84TA802257",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/2f19a355b6b2.html",
-      "condition": "new"
-    },
-    {
-      "name": "Accord Hybrid TOURING2026 Honda",
       "vin": "1HGCY2F8XTA802330",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/a1329ac01266.html",
       "condition": "new"
@@ -6139,15 +6139,21 @@
       "condition": "new"
     },
     {
-      "name": "Accord Hybrid TOURING2026 Honda",
-      "vin": "1HGCY2F86TA802700",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/07d40bf446b2.html",
+      "name": "Accord Hybrid SPORT-L2026 Honda",
+      "vin": "1HGCY2F7XTA802481",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/9df364dd3fa5.html",
       "condition": "new"
     },
     {
       "name": "Accord Hybrid TOURING2026 Honda",
-      "vin": "1HGCY2F80TA802675",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/d4d9ac0a67a8.html",
+      "vin": "1HGCY2F82TA802175",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/52c24ec392df.html",
+      "condition": "new"
+    },
+    {
+      "name": "Accord Hybrid TOURING2026 Honda",
+      "vin": "1HGCY2F88TA800382",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/abc08f581500.html",
       "condition": "new"
     },
     {
@@ -6157,63 +6163,21 @@
       "condition": "new"
     },
     {
-      "name": "Civic Hybrid Hatchback Sport2026 Honda",
-      "vin": "19XFL4H84TE400867",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/5c6f5dfe7c96.html",
+      "name": "Civic Hatchback Sport-L2027 Honda",
+      "vin": "19XFL2H92VE400009",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/7bd81ae86aa3.html",
       "condition": "new"
     },
     {
-      "name": "Civic Hybrid SPORT TOURING2026 Honda",
-      "vin": "2HGFE4F88TH015802",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/a924afa06f7d.html",
-      "condition": "new"
-    },
-    {
-      "name": "Civic Hybrid SPORT2026 Honda",
-      "vin": "2HGFE4F82TH017447",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/e486243c6750.html",
-      "condition": "new"
-    },
-    {
-      "name": "Civic Hybrid SPORT2026 Honda",
-      "vin": "2HGFE4F84TH017594",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/379e76d11f66.html",
-      "condition": "new"
-    },
-    {
-      "name": "Civic Hybrid SPORT2026 Honda",
-      "vin": "2HGFE2F53TH117065",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/c4cbfddb6841.html",
-      "condition": "new"
-    },
-    {
-      "name": "Civic Hybrid SPORT2026 Honda",
-      "vin": "2HGFE4F80TH019911",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/deb4209b3036.html",
+      "name": "Civic Hybrid Hatchback Sport Touring2027 Honda",
+      "vin": "19XFL4H96VE400123",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/3bc23af14ae9.html",
       "condition": "new"
     },
     {
       "name": "Civic Hybrid SPORT2026 Honda",
       "vin": "2HGFE4F88TH020546",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/81f4c7f32f53.html",
-      "condition": "new"
-    },
-    {
-      "name": "Civic Hybrid SPORT2026 Honda",
-      "vin": "2HGFE2F57TH118395",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/93525d5e1576.html",
-      "condition": "new"
-    },
-    {
-      "name": "Civic Hybrid SPORT TOURING2026 Honda",
-      "vin": "2HGFE4F89TH020362",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/428b8dc75a60.html",
-      "condition": "new"
-    },
-    {
-      "name": "Civic Hybrid SPORT TOURING2026 Honda",
-      "vin": "2HGFE4F81TH018735",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/0e5794c6b1ad.html",
       "condition": "new"
     },
     {
@@ -6229,21 +6193,9 @@
       "condition": "new"
     },
     {
-      "name": "Civic Hybrid Sport Touring2027 Honda",
-      "vin": "2HGFE4F94VH000080",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/d0b6da435445.html",
-      "condition": "new"
-    },
-    {
       "name": "Civic Hybrid Sport2027 Honda",
       "vin": "2HGFE4F80VH000262",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/5f26bd7287ad.html",
-      "condition": "new"
-    },
-    {
-      "name": "Civic Hybrid Sport Touring2027 Honda",
-      "vin": "2HGFE4F98VH000437",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/29fb1720de48.html",
       "condition": "new"
     },
     {
@@ -6277,12 +6229,6 @@
       "condition": "new"
     },
     {
-      "name": "Civic Hybrid Sport2027 Honda",
-      "vin": "2HGFE4F84VH000345",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/80dec8ea442c.html",
-      "condition": "new"
-    },
-    {
       "name": "Civic Hybrid Sport Touring2027 Honda",
       "vin": "2HGFE4F91VH000621",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/bb4d8fdb7807.html",
@@ -6290,26 +6236,8 @@
     },
     {
       "name": "Civic Hybrid Sport Touring2027 Honda",
-      "vin": "2HGFE4F98VH000616",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/a767f42ec91b.html",
-      "condition": "new"
-    },
-    {
-      "name": "Civic Hybrid Sport Touring2027 Honda",
       "vin": "2HGFE4F95VH000749",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/be8a2cce3a02.html",
-      "condition": "new"
-    },
-    {
-      "name": "Civic Hybrid Sport Touring2027 Honda",
-      "vin": "2HGFE4F97VH000736",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/21229d8537b3.html",
-      "condition": "new"
-    },
-    {
-      "name": "Civic Hybrid Sport Touring2027 Honda",
-      "vin": "2HGFE4F92VH001048",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/65d6304b2f32.html",
       "condition": "new"
     },
     {
@@ -6320,20 +6248,26 @@
     },
     {
       "name": "Civic Hybrid Sport Touring2027 Honda",
-      "vin": "2HGFE4F91VH000750",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/e335e5a857ae.html",
-      "condition": "new"
-    },
-    {
-      "name": "Civic Hybrid Sport Touring2027 Honda",
       "vin": "2HGFE4F99VH000740",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/fb7a3906bac7.html",
       "condition": "new"
     },
     {
       "name": "Civic Hybrid Sport Touring2027 Honda",
-      "vin": "2HGFE4F9XVH000486",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/6aaa58fbf838.html",
+      "vin": "2HGFE4F98VH000146",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/7b171d0fbb1b.html",
+      "condition": "new"
+    },
+    {
+      "name": "Civic Hybrid Sport Touring2027 Honda",
+      "vin": "2HGFE4F96VH000145",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/10b26809e245.html",
+      "condition": "new"
+    },
+    {
+      "name": "Civic Hybrid Sport Touring2027 Honda",
+      "vin": "2HGFE4F94VH000158",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/89c4390280df.html",
       "condition": "new"
     },
     {
@@ -6349,9 +6283,21 @@
       "condition": "new"
     },
     {
-      "name": "Civic Hybrid Sport2027 Honda",
-      "vin": "2HGFE4F80VH000388",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/ed4ded7154c3.html",
+      "name": "Civic Hybrid Sport Touring2027 Honda",
+      "vin": "2HGFE4F90VH000562",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/12fa5cc7d52b.html",
+      "condition": "new"
+    },
+    {
+      "name": "Civic Hybrid Sport Touring2027 Honda",
+      "vin": "2HGFE4F96VH000016",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/9106281b3f59.html",
+      "condition": "new"
+    },
+    {
+      "name": "Civic Hybrid Sport Touring2027 Honda",
+      "vin": "2HGFE4F92VH000028",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/7ad6f9557556.html",
       "condition": "new"
     },
     {
@@ -6392,6 +6338,12 @@
     },
     {
       "name": "Civic Hybrid Sport2027 Honda",
+      "vin": "2HGFE4F83VH000367",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/d67eab1cb6ed.html",
+      "condition": "new"
+    },
+    {
+      "name": "Civic Hybrid Sport2027 Honda",
       "vin": "2HGFE4F87VH001733",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/7be7a2e248fe.html",
       "condition": "new"
@@ -6416,12 +6368,6 @@
     },
     {
       "name": "Civic Hybrid Sport2027 Honda",
-      "vin": "2HGFE4F87VH001229",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/4d8862c4e7c6.html",
-      "condition": "new"
-    },
-    {
-      "name": "Civic Hybrid Sport2027 Honda",
       "vin": "2HGFE4F89VH001183",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/1778cd53fdb0.html",
       "condition": "new"
@@ -6436,6 +6382,12 @@
       "name": "Civic Hybrid Sport2027 Honda",
       "vin": "2HGFE4F81VH001193",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/24eb5fe43bb4.html",
+      "condition": "new"
+    },
+    {
+      "name": "Civic Hybrid Sport2027 Honda",
+      "vin": "2HGFE4F84VH000927",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/e172fa9e2a60.html",
       "condition": "new"
     },
     {
@@ -6463,15 +6415,15 @@
       "condition": "new"
     },
     {
-      "name": "Civic Hybrid Sport2027 Honda",
-      "vin": "2HGFE4F86VH000928",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/f4f42e6f6ff1.html",
+      "name": "Civic Hybrid Sport Touring2027 Honda",
+      "vin": "2HGFE4F95VH000623",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/ea5e08e278bb.html",
       "condition": "new"
     },
     {
-      "name": "Civic Hybrid Sport2027 Honda",
-      "vin": "2HGFE4F89VH000938",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/5ca7b9b8bab2.html",
+      "name": "Civic Hybrid Sport Touring2027 Honda",
+      "vin": "2HGFE4F9XVH000102",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/e8accf94947c.html",
       "condition": "new"
     },
     {
@@ -6488,8 +6440,164 @@
     },
     {
       "name": "Civic Hybrid Sport Touring2027 Honda",
+      "vin": "2HGFE4F9XVH002206",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/d4a3eee72453.html",
+      "condition": "new"
+    },
+    {
+      "name": "Civic Hybrid Sport Touring2027 Honda",
+      "vin": "2HGFE4F92VH002216",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/033d3ea3f203.html",
+      "condition": "new"
+    },
+    {
+      "name": "Civic Hybrid Sport Touring2027 Honda",
       "vin": "2HGFE4F93VH001964",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/614c7ce19f69.html",
+      "condition": "new"
+    },
+    {
+      "name": "Civic Hybrid Sport Touring2027 Honda",
+      "vin": "2HGFE4F93VH000443",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/cd6122112b5a.html",
+      "condition": "new"
+    },
+    {
+      "name": "Civic Hybrid Sport2027 Honda",
+      "vin": "2HGFE4F80VH002299",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/2807479e3714.html",
+      "condition": "new"
+    },
+    {
+      "name": "Civic Hybrid Sport2027 Honda",
+      "vin": "2HGFE4F8XVH002293",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/595d0b894a2b.html",
+      "condition": "new"
+    },
+    {
+      "name": "Civic Hybrid Sport Touring2027 Honda",
+      "vin": "2HGFE4F96VH002140",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/d161e43cf097.html",
+      "condition": "new"
+    },
+    {
+      "name": "Civic Hybrid Sport Touring2027 Honda",
+      "vin": "2HGFE4F93VH002225",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/1c7644bfc914.html",
+      "condition": "new"
+    },
+    {
+      "name": "Civic Hybrid Sport2027 Honda",
+      "vin": "2HGFE4F88VH001501",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/13bcd846d27a.html",
+      "condition": "new"
+    },
+    {
+      "name": "Civic Hybrid Sport2027 Honda",
+      "vin": "2HGFE4F84VH001401",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/d7774b18eb8c.html",
+      "condition": "new"
+    },
+    {
+      "name": "Civic Hybrid Sport Touring2027 Honda",
+      "vin": "2HGFE4F94VH001603",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/df709025102d.html",
+      "condition": "new"
+    },
+    {
+      "name": "Civic Hybrid Sport Touring2027 Honda",
+      "vin": "2HGFE4F9XVH001606",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/247d48e7090a.html",
+      "condition": "new"
+    },
+    {
+      "name": "Civic Hybrid Sport2027 Honda",
+      "vin": "2HGFE4F82VH001820",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/0f459af27f57.html",
+      "condition": "new"
+    },
+    {
+      "name": "Civic Hybrid Sport2027 Honda",
+      "vin": "2HGFE4F84VH001835",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/f617392b1334.html",
+      "condition": "new"
+    },
+    {
+      "name": "Civic Hybrid Sport Touring2027 Honda",
+      "vin": "2HGFE4F94VH002556",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/ac56dab186ae.html",
+      "condition": "new"
+    },
+    {
+      "name": "Civic Hybrid Sport2027 Honda",
+      "vin": "2HGFE4F8XVH002598",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/6cfacc8ef1c5.html",
+      "condition": "new"
+    },
+    {
+      "name": "Civic Hybrid Sport Touring2027 Honda",
+      "vin": "2HGFE4F91VH001963",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/aaac9b930cbd.html",
+      "condition": "new"
+    },
+    {
+      "name": "Civic Hybrid Sport Touring2027 Honda",
+      "vin": "2HGFE4F96VH002493",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/60be10aeeee3.html",
+      "condition": "new"
+    },
+    {
+      "name": "Civic Hybrid Sport Touring2027 Honda",
+      "vin": "2HGFE4F97VH002485",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/d97b2c1664fc.html",
+      "condition": "new"
+    },
+    {
+      "name": "Civic Hybrid Sport Touring2027 Honda",
+      "vin": "2HGFE4F90VH001615",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/a92ddfbcb2e3.html",
+      "condition": "new"
+    },
+    {
+      "name": "Civic Hybrid Sport Touring2027 Honda",
+      "vin": "2HGFE4F93VH001785",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/7646240471dd.html",
+      "condition": "new"
+    },
+    {
+      "name": "Civic Hybrid Sport Touring2027 Honda",
+      "vin": "2HGFE4F92VH001776",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/b8dca5bd4bbb.html",
+      "condition": "new"
+    },
+    {
+      "name": "Civic Hybrid Sport Touring2027 Honda",
+      "vin": "2HGFE4F92VH001602",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/83c296415ac3.html",
+      "condition": "new"
+    },
+    {
+      "name": "Civic Hybrid Sport Touring2027 Honda",
+      "vin": "2HGFE4F92VH002779",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/1fdd6140403f.html",
+      "condition": "new"
+    },
+    {
+      "name": "Civic Hybrid Sport Touring2027 Honda",
+      "vin": "2HGFE4F97VH001983",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/c3a0ea25fa39.html",
+      "condition": "new"
+    },
+    {
+      "name": "Civic Hybrid Sport Touring2027 Honda",
+      "vin": "2HGFE4F9XVH002836",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/2140d0808d86.html",
+      "condition": "new"
+    },
+    {
+      "name": "Civic Hybrid Sport2027 Honda",
+      "vin": "2HGFE4F81VH002926",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/355976127db6.html",
       "condition": "new"
     },
     {
@@ -6502,30 +6610,6 @@
       "name": "Civic Type R Type R2027 Honda",
       "vin": "2HGFE4F88VH000221",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/fa243ff064c1.html",
-      "condition": "new"
-    },
-    {
-      "name": "Civic SPORT2026 Honda",
-      "vin": "2HGFE2F50TH112566",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/32e632f60333.html",
-      "condition": "new"
-    },
-    {
-      "name": "Civic SPORT2026 Honda",
-      "vin": "2HGFE2F50TH115709",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/d9fecbd0dc01.html",
-      "condition": "new"
-    },
-    {
-      "name": "Civic SPORT2026 Honda",
-      "vin": "2HGFE2F57TH118462",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/d67595488c75.html",
-      "condition": "new"
-    },
-    {
-      "name": "Civic SPORT2026 Honda",
-      "vin": "2HGFE2F56TH110384",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/5ef01cb54ca5.html",
       "condition": "new"
     },
     {
@@ -6548,20 +6632,8 @@
     },
     {
       "name": "Civic LX2027 Honda",
-      "vin": "2HGFE2F21VH100354",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/782329b0d42a.html",
-      "condition": "new"
-    },
-    {
-      "name": "Civic LX2027 Honda",
       "vin": "2HGFE2F28VH100013",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/afff66686a4f.html",
-      "condition": "new"
-    },
-    {
-      "name": "Civic LX2027 Honda",
-      "vin": "2HGFE2F2XVH100014",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/e47844959c3d.html",
       "condition": "new"
     },
     {
@@ -6578,8 +6650,26 @@
     },
     {
       "name": "Civic LX2027 Honda",
-      "vin": "2HGFE2F29VH100375",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/ed062e1e29db.html",
+      "vin": "2HGFE2F22VH100668",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/9cdd0f8ab4a4.html",
+      "condition": "new"
+    },
+    {
+      "name": "Civic LX2027 Honda",
+      "vin": "2HGFE2F20VH100670",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/ef65ef8d31b5.html",
+      "condition": "new"
+    },
+    {
+      "name": "Civic LX2027 Honda",
+      "vin": "2HGFE2F28VH100674",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/8f7e4b38aefe.html",
+      "condition": "new"
+    },
+    {
+      "name": "Civic LX2027 Honda",
+      "vin": "2HGFE2F25VH100695",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/ccafeab381b4.html",
       "condition": "new"
     },
     {
@@ -6590,8 +6680,32 @@
     },
     {
       "name": "Civic LX2027 Honda",
-      "vin": "2HGFE2F2XVH100899",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/3ea31aa32ebd.html",
+      "vin": "2HGFE2F28VH100903",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/781f1fde0e6d.html",
+      "condition": "new"
+    },
+    {
+      "name": "Civic LX2027 Honda",
+      "vin": "2HGFE2F23VH101036",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/0adc74661eab.html",
+      "condition": "new"
+    },
+    {
+      "name": "Civic LX2027 Honda",
+      "vin": "2HGFE2F2XVH100370",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/bb2f2ad02aa7.html",
+      "condition": "new"
+    },
+    {
+      "name": "Civic LX2027 Honda",
+      "vin": "2HGFE2F2XVH100451",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/fa5d36232422.html",
+      "condition": "new"
+    },
+    {
+      "name": "Civic LX2027 Honda",
+      "vin": "2HGFE2F23VH100369",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/fa2d96fa6192.html",
       "condition": "new"
     },
     {
@@ -6601,9 +6715,57 @@
       "condition": "new"
     },
     {
-      "name": "CR-V Hybrid SPORT HYBRID2026 Honda",
-      "vin": "2HKRS6H57TH224751",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/4a82c4c7f260.html",
+      "name": "Civic LX2027 Honda",
+      "vin": "2HGFE2F25VH101443",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/9a0ffc0a1060.html",
+      "condition": "new"
+    },
+    {
+      "name": "Civic LX2027 Honda",
+      "vin": "2HGFE2F29VH101445",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/6e5ac592c56b.html",
+      "condition": "new"
+    },
+    {
+      "name": "Civic LX2027 Honda",
+      "vin": "2HGFE2F29VH101123",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/4b1e0469ba52.html",
+      "condition": "new"
+    },
+    {
+      "name": "Civic SPORT-L2027 Honda",
+      "vin": "2HGFE2F9XVH102410",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/ba8b4d2165b7.html",
+      "condition": "new"
+    },
+    {
+      "name": "Civic SPORT-L2027 Honda",
+      "vin": "2HGFE2F99VH102673",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/17c13c716d05.html",
+      "condition": "new"
+    },
+    {
+      "name": "Civic SPORT-L2027 Honda",
+      "vin": "2HGFE2F99VH102849",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/e1afbd525641.html",
+      "condition": "new"
+    },
+    {
+      "name": "CR-V Hybrid TRAILSPORT HYBRID2026 Honda",
+      "vin": "2HKRS6H67TH202838",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/626c27de0fc6.html",
+      "condition": "new"
+    },
+    {
+      "name": "CR-V Hybrid TRAILSPORT HYBRID2026 Honda",
+      "vin": "2HKRS6H62TH209745",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/f0193775f0ce.html",
+      "condition": "new"
+    },
+    {
+      "name": "CR-V Hybrid TRAILSPORT HYBRID2026 Honda",
+      "vin": "2HKRS6H60TH213681",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/95f6034f4ceb.html",
       "condition": "new"
     },
     {
@@ -6614,44 +6776,8 @@
     },
     {
       "name": "CR-V Hybrid SPORT HYBRID2026 Honda",
-      "vin": "2HKRS6H58TH231532",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/03cf8ff41f54.html",
-      "condition": "new"
-    },
-    {
-      "name": "CR-V Hybrid EX-L HYBRID2026 Honda",
-      "vin": "2HKRS6H73TH237160",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/a970c272dedb.html",
-      "condition": "new"
-    },
-    {
-      "name": "CR-V Hybrid SPORT HYBRID2026 Honda",
       "vin": "2HKRS6H50TH233257",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/eb95e39092b4.html",
-      "condition": "new"
-    },
-    {
-      "name": "CR-V Hybrid SPORT HYBRID2026 Honda",
-      "vin": "2HKRS6H54TH236517",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/9725a1f9e475.html",
-      "condition": "new"
-    },
-    {
-      "name": "CR-V Hybrid SPORT HYBRID2026 Honda",
-      "vin": "2HKRS6H52TH236905",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/7eba0fb6a743.html",
-      "condition": "new"
-    },
-    {
-      "name": "CR-V Hybrid SPORT HYBRID2026 Honda",
-      "vin": "2HKRS6H53TH236315",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/b7b0ebeed863.html",
-      "condition": "new"
-    },
-    {
-      "name": "CR-V Hybrid SPORT HYBRID2026 Honda",
-      "vin": "2HKRS6H50TH236286",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/82ee61c9ba71.html",
       "condition": "new"
     },
     {
@@ -6661,39 +6787,9 @@
       "condition": "new"
     },
     {
-      "name": "CR-V Hybrid EX-L HYBRID2026 Honda",
-      "vin": "2HKRS6H76TH240683",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/59c4a224ad1c.html",
-      "condition": "new"
-    },
-    {
-      "name": "CR-V Hybrid SPORT HYBRID2026 Honda",
-      "vin": "2HKRS6H54TH248344",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/6283fc93a8d4.html",
-      "condition": "new"
-    },
-    {
       "name": "CR-V Hybrid SPORT HYBRID2026 Honda",
       "vin": "2HKRS6H5XTH247229",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/d4271b465113.html",
-      "condition": "new"
-    },
-    {
-      "name": "CR-V Hybrid SPORT HYBRID2026 Honda",
-      "vin": "2HKRS6H5XTH251068",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/394d6cafc618.html",
-      "condition": "new"
-    },
-    {
-      "name": "CR-V Hybrid SPORT HYBRID2026 Honda",
-      "vin": "2HKRS6H52TH249704",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/8c94f4b0b5ce.html",
-      "condition": "new"
-    },
-    {
-      "name": "CR-V Hybrid SPORT HYBRID2026 Honda",
-      "vin": "2HKRS6H57TH250640",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/9ee7cde300df.html",
       "condition": "new"
     },
     {
@@ -6710,44 +6806,20 @@
     },
     {
       "name": "CR-V Hybrid SPORT HYBRID2026 Honda",
-      "vin": "2HKRS6H52TH239576",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/03fe3e2d9221.html",
+      "vin": "2HKRS6H58TH236729",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/3719277d3aac.html",
       "condition": "new"
     },
     {
       "name": "CR-V Hybrid SPORT HYBRID2026 Honda",
-      "vin": "2HKRS6H59TH251420",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/c1e60bf9eccb.html",
+      "vin": "2HKRS6H52TH239576",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/03fe3e2d9221.html",
       "condition": "new"
     },
     {
       "name": "CR-V Hybrid EX-L HYBRID2026 Honda",
       "vin": "2HKRS6H78TH242788",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/17c0017a7692.html",
-      "condition": "new"
-    },
-    {
-      "name": "CR-V Hybrid EX-L HYBRID2026 Honda",
-      "vin": "2HKRS6H78TH242791",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/ec071dceb56f.html",
-      "condition": "new"
-    },
-    {
-      "name": "CR-V Hybrid EX-L HYBRID2026 Honda",
-      "vin": "2HKRS6H74TH249754",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/12ed732893ac.html",
-      "condition": "new"
-    },
-    {
-      "name": "CR-V Hybrid SPORT HYBRID2026 Honda",
-      "vin": "2HKRS6H58TH244569",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/0e8775a94dc1.html",
-      "condition": "new"
-    },
-    {
-      "name": "CR-V Hybrid TOURING HYBRID2027 Honda",
-      "vin": "2HKRS6H98VH202134",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/943ea646eda0.html",
       "condition": "new"
     },
     {
@@ -6836,12 +6908,6 @@
     },
     {
       "name": "CR-V Hybrid EX-L HYBRID2027 Honda",
-      "vin": "2HKRS6H76VH200381",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/9a2c2c5712ad.html",
-      "condition": "new"
-    },
-    {
-      "name": "CR-V Hybrid EX-L HYBRID2027 Honda",
       "vin": "2HKRS6H76VH200378",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/29179292b34e.html",
       "condition": "new"
@@ -6889,27 +6955,9 @@
       "condition": "new"
     },
     {
-      "name": "CR-V Hybrid TOURING HYBRID2027 Honda",
-      "vin": "2HKRS6H91VH201567",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/200508239559.html",
-      "condition": "new"
-    },
-    {
       "name": "CR-V Hybrid SPORT HYBRID2027 Honda",
       "vin": "2HKRS6H57VH201439",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/191d5ef00747.html",
-      "condition": "new"
-    },
-    {
-      "name": "CR-V Hybrid TOURING HYBRID2027 Honda",
-      "vin": "2HKRS6H92VH201089",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/ffd699483882.html",
-      "condition": "new"
-    },
-    {
-      "name": "CR-V Hybrid TOURING HYBRID2027 Honda",
-      "vin": "2HKRS6H99VH202692",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/9e65059c26c1.html",
       "condition": "new"
     },
     {
@@ -6950,26 +6998,8 @@
     },
     {
       "name": "CR-V Hybrid TOURING HYBRID2027 Honda",
-      "vin": "2HKRS6H90VH202693",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/855e2e181ea3.html",
-      "condition": "new"
-    },
-    {
-      "name": "CR-V Hybrid TOURING HYBRID2027 Honda",
       "vin": "2HKRS6H99VH201395",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/297d94b75e4a.html",
-      "condition": "new"
-    },
-    {
-      "name": "CR-V Hybrid EX-L HYBRID2027 Honda",
-      "vin": "2HKRS6H76VH201840",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/61f6ca81accd.html",
-      "condition": "new"
-    },
-    {
-      "name": "CR-V Hybrid EX-L HYBRID2027 Honda",
-      "vin": "2HKRS6H78VH202066",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/603eb6fa4d4d.html",
       "condition": "new"
     },
     {
@@ -6994,18 +7024,6 @@
       "name": "CR-V Hybrid SPORT HYBRID2027 Honda",
       "vin": "2HKRS6H59VH201779",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/2af3a423ae52.html",
-      "condition": "new"
-    },
-    {
-      "name": "CR-V Hybrid SPORT HYBRID2027 Honda",
-      "vin": "2HKRS6H5XVH203864",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/8a0b373ec78e.html",
-      "condition": "new"
-    },
-    {
-      "name": "CR-V Hybrid TOURING HYBRID2027 Honda",
-      "vin": "2HKRS6H98VH204188",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/d469d928a147.html",
       "condition": "new"
     },
     {
@@ -7040,8 +7058,8 @@
     },
     {
       "name": "CR-V Hybrid TOURING HYBRID2027 Honda",
-      "vin": "2HKRS6H99VH204619",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/e9ac19fd1590.html",
+      "vin": "2HKRS6H99VH204166",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/8ae2f0ac4d4c.html",
       "condition": "new"
     },
     {
@@ -7063,9 +7081,9 @@
       "condition": "new"
     },
     {
-      "name": "CR-V Hybrid SPORT HYBRID2027 Honda",
-      "vin": "2HKRS6H54VH205514",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/a6613d47f870.html",
+      "name": "CR-V Hybrid TOURING HYBRID2027 Honda",
+      "vin": "2HKRS6H91VH205070",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/d5c00bce0bc5.html",
       "condition": "new"
     },
     {
@@ -7105,27 +7123,9 @@
       "condition": "new"
     },
     {
-      "name": "CR-V Hybrid EX-L HYBRID2027 Honda",
-      "vin": "2HKRS6H75VH206382",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/42f80d6b8b40.html",
-      "condition": "new"
-    },
-    {
-      "name": "CR-V Hybrid TOURING HYBRID2027 Honda",
-      "vin": "2HKRS6H93VH206317",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/06c7bffbe7a1.html",
-      "condition": "new"
-    },
-    {
       "name": "CR-V Hybrid TOURING HYBRID2027 Honda",
       "vin": "2HKRS6H9XVH206329",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/87dd44897b80.html",
-      "condition": "new"
-    },
-    {
-      "name": "CR-V Hybrid TOURING HYBRID2027 Honda",
-      "vin": "2HKRS6H93VH206320",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/f06ee6409b4a.html",
       "condition": "new"
     },
     {
@@ -7135,27 +7135,9 @@
       "condition": "new"
     },
     {
-      "name": "CR-V Hybrid SPORT HYBRID2027 Honda",
-      "vin": "2HKRS6H58VH205516",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/60b952e70d1d.html",
-      "condition": "new"
-    },
-    {
-      "name": "CR-V Hybrid TOURING HYBRID2027 Honda",
-      "vin": "2HKRS6H90VH204332",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/8f79f69b14ee.html",
-      "condition": "new"
-    },
-    {
       "name": "CR-V Hybrid TOURING HYBRID2027 Honda",
       "vin": "2HKRS6H94VH204334",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/0cdf340c5cb6.html",
-      "condition": "new"
-    },
-    {
-      "name": "CR-V Hybrid TOURING HYBRID2027 Honda",
-      "vin": "2HKRS6H99VH205642",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/f037939c9e1e.html",
       "condition": "new"
     },
     {
@@ -7190,6 +7172,24 @@
     },
     {
       "name": "CR-V Hybrid TOURING HYBRID2027 Honda",
+      "vin": "2HKRS6H95VH201345",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/2b57aef6bcc1.html",
+      "condition": "new"
+    },
+    {
+      "name": "CR-V Hybrid TOURING HYBRID2027 Honda",
+      "vin": "2HKRS6H91VH202704",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/2a73625b7450.html",
+      "condition": "new"
+    },
+    {
+      "name": "CR-V Hybrid SPORT HYBRID2027 Honda",
+      "vin": "2HKRS6H51VH205518",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/393556c44112.html",
+      "condition": "new"
+    },
+    {
+      "name": "CR-V Hybrid TOURING HYBRID2027 Honda",
       "vin": "2HKRS6H92VH206163",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/aa6764bb23db.html",
       "condition": "new"
@@ -7198,12 +7198,6 @@
       "name": "CR-V Hybrid EX-L HYBRID2027 Honda",
       "vin": "2HKRS6H7XVH206085",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/7e055f6d612c.html",
-      "condition": "new"
-    },
-    {
-      "name": "CR-V Hybrid SPORT HYBRID2027 Honda",
-      "vin": "2HKRS6H58VH206505",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/6e3eed728330.html",
       "condition": "new"
     },
     {
@@ -7261,9 +7255,21 @@
       "condition": "new"
     },
     {
-      "name": "CR-V Hybrid EX-L HYBRID2027 Honda",
-      "vin": "2HKRS6H72VH206274",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/99b7f4251d15.html",
+      "name": "CR-V Hybrid TOURING HYBRID2027 Honda",
+      "vin": "2HKRS6H9XVH204810",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/e356deb2c4e8.html",
+      "condition": "new"
+    },
+    {
+      "name": "CR-V Hybrid SPORT HYBRID2027 Honda",
+      "vin": "2HKRS6H58VH204530",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/2a55ccb45e23.html",
+      "condition": "new"
+    },
+    {
+      "name": "CR-V Hybrid SPORT HYBRID2027 Honda",
+      "vin": "2HKRS6H53VH205925",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/595284f900cf.html",
       "condition": "new"
     },
     {
@@ -7276,18 +7282,6 @@
       "name": "CR-V Hybrid SPORT HYBRID2027 Honda",
       "vin": "2HKRS6H53VH208341",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/cd9fb4fd3ab4.html",
-      "condition": "new"
-    },
-    {
-      "name": "CR-V Hybrid EX-L HYBRID2027 Honda",
-      "vin": "2HKRS6H73VH208468",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/42253f18e2c3.html",
-      "condition": "new"
-    },
-    {
-      "name": "CR-V Hybrid TOURING HYBRID2027 Honda",
-      "vin": "2HKRS6H93VH208407",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/6648eed47ea3.html",
       "condition": "new"
     },
     {
@@ -7376,20 +7370,8 @@
     },
     {
       "name": "CR-V Hybrid TOURING HYBRID2027 Honda",
-      "vin": "2HKRS6H91VH206476",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/cf853148479e.html",
-      "condition": "new"
-    },
-    {
-      "name": "CR-V Hybrid TOURING HYBRID2027 Honda",
       "vin": "2HKRS6H91VH208938",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/9a92239e870c.html",
-      "condition": "new"
-    },
-    {
-      "name": "CR-V Hybrid TOURING HYBRID2027 Honda",
-      "vin": "2HKRS6H90VH208736",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/25727e4aee31.html",
       "condition": "new"
     },
     {
@@ -7399,15 +7381,153 @@
       "condition": "new"
     },
     {
+      "name": "CR-V Hybrid EX-L HYBRID2027 Honda",
+      "vin": "2HKRS6H77VH209056",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/23a1f342e309.html",
+      "condition": "new"
+    },
+    {
       "name": "CR-V Hybrid TOURING HYBRID2027 Honda",
-      "vin": "2HKRS6H98VH208709",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/8e729c7fd7ff.html",
+      "vin": "2HKRS6H96VH209244",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/a94baeaa462f.html",
+      "condition": "new"
+    },
+    {
+      "name": "CR-V Hybrid TOURING HYBRID2027 Honda",
+      "vin": "2HKRS6H96VH208935",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/3477a55e749d.html",
+      "condition": "new"
+    },
+    {
+      "name": "CR-V Hybrid SPORT HYBRID2027 Honda",
+      "vin": "2HKRS6H53VH208209",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/3c18f3b80a76.html",
+      "condition": "new"
+    },
+    {
+      "name": "CR-V Hybrid TOURING HYBRID2027 Honda",
+      "vin": "2HKRS6H92VH208298",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/7cd78f7e44f9.html",
+      "condition": "new"
+    },
+    {
+      "name": "CR-V Hybrid SPORT HYBRID2027 Honda",
+      "vin": "2HKRS6H54VH208199",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/5b5eeaa3b02e.html",
+      "condition": "new"
+    },
+    {
+      "name": "CR-V Hybrid SPORT HYBRID2027 Honda",
+      "vin": "2HKRS6H50VH201444",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/5802aa8d7f81.html",
+      "condition": "new"
+    },
+    {
+      "name": "CR-V Hybrid SPORT HYBRID2027 Honda",
+      "vin": "2HKRS6H54VH205514",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/b86d61b2736b.html",
+      "condition": "new"
+    },
+    {
+      "name": "CR-V Hybrid TOURING HYBRID2027 Honda",
+      "vin": "2HKRS6H93VH208939",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/77540b8328a2.html",
+      "condition": "new"
+    },
+    {
+      "name": "CR-V Hybrid TOURING HYBRID2027 Honda",
+      "vin": "2HKRS6H9XVH208601",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/411b95b4ba20.html",
       "condition": "new"
     },
     {
       "name": "CR-V Hybrid EX-L HYBRID2027 Honda",
-      "vin": "2HKRS6H77VH209056",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/23a1f342e309.html",
+      "vin": "2HKRS6H90VH205769",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/156f710f158c.html",
+      "condition": "new"
+    },
+    {
+      "name": "CR-V Hybrid EX-L HYBRID2027 Honda",
+      "vin": "2HKRS6H75VH209993",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/3d33ba4a7429.html",
+      "condition": "new"
+    },
+    {
+      "name": "CR-V Hybrid TRAILSPORT HYBRID2027 Honda",
+      "vin": "2HKRS6H63VH209482",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/80e626472a07.html",
+      "condition": "new"
+    },
+    {
+      "name": "CR-V Hybrid EX-L HYBRID2027 Honda",
+      "vin": "2HKRS6H70VH206287",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/98df642f0402.html",
+      "condition": "new"
+    },
+    {
+      "name": "CR-V Hybrid EX-L HYBRID2027 Honda",
+      "vin": "2HKRS6H77VH200504",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/4c56d136a767.html",
+      "condition": "new"
+    },
+    {
+      "name": "CR-V Hybrid TOURING HYBRID2027 Honda",
+      "vin": "2HKRS6H9XVH208713",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/1e25f27c0db9.html",
+      "condition": "new"
+    },
+    {
+      "name": "CR-V Hybrid TOURING HYBRID2027 Honda",
+      "vin": "2HKRS6H98VH209505",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/c081e385cd3a.html",
+      "condition": "new"
+    },
+    {
+      "name": "CR-V Hybrid SPORT HYBRID2027 Honda",
+      "vin": "2HKRS6H55VH208163",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/995e79700d89.html",
+      "condition": "new"
+    },
+    {
+      "name": "CR-V Hybrid SPORT HYBRID2027 Honda",
+      "vin": "2HKRS6H54VH210860",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/7b1b18f24653.html",
+      "condition": "new"
+    },
+    {
+      "name": "CR-V Hybrid EX-L HYBRID2027 Honda",
+      "vin": "2HKRS6H78VH211527",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/c300f033f57b.html",
+      "condition": "new"
+    },
+    {
+      "name": "CR-V Hybrid EX-L HYBRID2027 Honda",
+      "vin": "2HKRS6H79VH211519",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/f234a5b1b592.html",
+      "condition": "new"
+    },
+    {
+      "name": "CR-V Hybrid EX-L HYBRID2027 Honda",
+      "vin": "2HKRS6H74VH211508",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/faf7f2a5d2b5.html",
+      "condition": "new"
+    },
+    {
+      "name": "CR-V Hybrid EX-L HYBRID2027 Honda",
+      "vin": "2HKRS6H74VH211539",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/90220fa645ed.html",
+      "condition": "new"
+    },
+    {
+      "name": "CR-V Hybrid TOURING HYBRID2027 Honda",
+      "vin": "2HKRS6H9XVH211577",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/943991dab017.html",
+      "condition": "new"
+    },
+    {
+      "name": "CR-V SPORT2026 Honda",
+      "vin": "2HKRS4H57TH103321",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/cb10a018b83a.html",
       "condition": "new"
     },
     {
@@ -7441,12 +7561,6 @@
       "condition": "new"
     },
     {
-      "name": "CR-V LX AWD2026 Honda",
-      "vin": "2HKRS4H22TH107654",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/b60235df5865.html",
-      "condition": "new"
-    },
-    {
       "name": "CR-V SPORT2026 Honda",
       "vin": "2HKRS4H55TH112082",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/9a0c127ccb76.html",
@@ -7454,14 +7568,14 @@
     },
     {
       "name": "CR-V SPORT2026 Honda",
-      "vin": "2HKRS4H53TH112825",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/2634123923e5.html",
+      "vin": "2HKRS4H57TH112830",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/527720b0e045.html",
       "condition": "new"
     },
     {
       "name": "CR-V SPORT2026 Honda",
-      "vin": "2HKRS4H57TH112830",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/527720b0e045.html",
+      "vin": "2HKRS4H5XTH112823",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/7021b29b0a4c.html",
       "condition": "new"
     },
     {
@@ -7544,50 +7658,14 @@
     },
     {
       "name": "CR-V SPORT2026 Honda",
-      "vin": "2HKRS4H54TH118004",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/5cd09c39dc24.html",
-      "condition": "new"
-    },
-    {
-      "name": "CR-V SPORT2026 Honda",
       "vin": "2HKRS4H50TH119733",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/47cd4a55e866.html",
-      "condition": "new"
-    },
-    {
-      "name": "CR-V LX AWD2026 Honda",
-      "vin": "2HKRS4H29TH108364",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/c0d689ebd067.html",
-      "condition": "new"
-    },
-    {
-      "name": "CR-V LX AWD2026 Honda",
-      "vin": "2HKRS4H22TH114555",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/2f51aa1be1e5.html",
-      "condition": "new"
-    },
-    {
-      "name": "CR-V SPORT2026 Honda",
-      "vin": "2HKRS4H5XTH120162",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/baee2ff37557.html",
       "condition": "new"
     },
     {
       "name": "CR-V SPORT2026 Honda",
       "vin": "2HKRS4H53TH111951",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/db486aa1c039.html",
-      "condition": "new"
-    },
-    {
-      "name": "CR-V LX AWD2026 Honda",
-      "vin": "2HKRS4H23TH117772",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/734d0d49bd28.html",
-      "condition": "new"
-    },
-    {
-      "name": "CR-V LX AWD2026 Honda",
-      "vin": "2HKRS4H22TH105953",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/0f7c4b85ea0e.html",
       "condition": "new"
     },
     {
@@ -7609,6 +7687,36 @@
       "condition": "new"
     },
     {
+      "name": "CR-V LX 2WD2027 Honda",
+      "vin": "2HKRS3H21VH000009",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/f1492708f25f.html",
+      "condition": "new"
+    },
+    {
+      "name": "CR-V LX AWD2027 Honda",
+      "vin": "2HKRS4H20VH104089",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/7380f85d8097.html",
+      "condition": "new"
+    },
+    {
+      "name": "CR-V LX 2WD2027 Honda",
+      "vin": "2HKRS3H22VH000360",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/60b2c7416542.html",
+      "condition": "new"
+    },
+    {
+      "name": "CR-V SPORT2027 Honda",
+      "vin": "2HKRS4H58VH105176",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/6bda7b467914.html",
+      "condition": "new"
+    },
+    {
+      "name": "CR-V SPORT2027 Honda",
+      "vin": "2HKRS4H56VH105290",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/c65a6e2ec660.html",
+      "condition": "new"
+    },
+    {
       "name": "HR-V SPORT2026 Honda",
       "vin": "3CZRZ2H53TM111520",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/ff7d541ca68a.html",
@@ -7624,12 +7732,6 @@
       "name": "HR-V LX 4WD2027 Honda",
       "vin": "3CZRZ2H35VM102609",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/a07f01175805.html",
-      "condition": "new"
-    },
-    {
-      "name": "HR-V SPORT2027 Honda",
-      "vin": "3CZRZ2H55VM103065",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/3c882771fd66.html",
       "condition": "new"
     },
     {
@@ -7699,21 +7801,9 @@
       "condition": "new"
     },
     {
-      "name": "HR-V SPORT2027 Honda",
-      "vin": "3CZRZ2H59VM100945",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/1fdf2797230a.html",
-      "condition": "new"
-    },
-    {
       "name": "HR-V LX 2WD2027 Honda",
       "vin": "3CZRZ1H36VM101396",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/7feb8533e756.html",
-      "condition": "new"
-    },
-    {
-      "name": "HR-V SPORT2027 Honda",
-      "vin": "3CZRZ2H5XVM105393",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/7b0ec9d9d6f3.html",
       "condition": "new"
     },
     {
@@ -7729,21 +7819,15 @@
       "condition": "new"
     },
     {
-      "name": "HR-V SPORT2027 Honda",
-      "vin": "3CZRZ2H52VM107378",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/3d1cc32c2801.html",
+      "name": "HR-V EX-L2027 Honda",
+      "vin": "3CZRZ2H78VM107287",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/e491af5273c0.html",
       "condition": "new"
     },
     {
       "name": "HR-V SPORT2027 Honda",
       "vin": "3CZRZ2H53VM107387",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/a74ca24c795f.html",
-      "condition": "new"
-    },
-    {
-      "name": "HR-V EX-L2027 Honda",
-      "vin": "3CZRZ2H75VM107800",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/32fca2d1e006.html",
       "condition": "new"
     },
     {
@@ -7768,18 +7852,6 @@
       "name": "HR-V SPORT2027 Honda",
       "vin": "3CZRZ2H57VM107957",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/c7685457e2de.html",
-      "condition": "new"
-    },
-    {
-      "name": "HR-V LX 4WD2027 Honda",
-      "vin": "3CZRZ2H34VM107171",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/caea409e8d43.html",
-      "condition": "new"
-    },
-    {
-      "name": "HR-V SPORT2027 Honda",
-      "vin": "3CZRZ2H51VM105380",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/2f72adf83076.html",
       "condition": "new"
     },
     {
@@ -7819,21 +7891,9 @@
       "condition": "new"
     },
     {
-      "name": "HR-V LX 4WD2027 Honda",
-      "vin": "3CZRZ2H35VM109303",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/055015724625.html",
-      "condition": "new"
-    },
-    {
       "name": "HR-V EX-L2027 Honda",
       "vin": "3CZRZ2H75VM109482",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/d161608e011e.html",
-      "condition": "new"
-    },
-    {
-      "name": "HR-V EX-L2027 Honda",
-      "vin": "3CZRZ2H76VM109121",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/dec7ee854971.html",
       "condition": "new"
     },
     {
@@ -7855,15 +7915,69 @@
       "condition": "new"
     },
     {
-      "name": "Odyssey Touring2026 Honda",
-      "vin": "5FNRL6H89TB501566",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/41f7dd8b8a91.html",
+      "name": "HR-V EX-L2027 Honda",
+      "vin": "3CZRZ2H7XVM109672",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/f4bb73fd2f27.html",
       "condition": "new"
     },
     {
-      "name": "Odyssey Black Edition2026 Honda",
-      "vin": "5FNRL6H05TB502661",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/65ce45e27c4a.html",
+      "name": "HR-V SPORT2027 Honda",
+      "vin": "3CZRZ2H54VM109634",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/d342f188bb17.html",
+      "condition": "new"
+    },
+    {
+      "name": "HR-V SPORT2027 Honda",
+      "vin": "3CZRZ2H57VM100538",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/d1a137413620.html",
+      "condition": "new"
+    },
+    {
+      "name": "HR-V LX 2WD2027 Honda",
+      "vin": "3CZRZ1H3XVM101966",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/4f0252624fec.html",
+      "condition": "new"
+    },
+    {
+      "name": "HR-V EX-L2027 Honda",
+      "vin": "3CZRZ2H72VM109200",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/5c7dcd5c90a7.html",
+      "condition": "new"
+    },
+    {
+      "name": "HR-V SPORT2027 Honda",
+      "vin": "3CZRZ2H52VM107378",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/b8baa881b85a.html",
+      "condition": "new"
+    },
+    {
+      "name": "HR-V LX 2WD2027 Honda",
+      "vin": "3CZRZ1H32VM101119",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/c9cab62df423.html",
+      "condition": "new"
+    },
+    {
+      "name": "HR-V SPORT2027 Honda",
+      "vin": "3CZRZ2H59VM110231",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/5f50c35d29ee.html",
+      "condition": "new"
+    },
+    {
+      "name": "HR-V EX-L2027 Honda",
+      "vin": "3CZRZ2H79VM110294",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/d9c3f102335c.html",
+      "condition": "new"
+    },
+    {
+      "name": "HR-V EX-L2027 Honda",
+      "vin": "3CZRZ2H7XVM110319",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/31105f1957bd.html",
+      "condition": "new"
+    },
+    {
+      "name": "Odyssey Touring2026 Honda",
+      "vin": "5FNRL6H89TB501566",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/41f7dd8b8a91.html",
       "condition": "new"
     },
     {
@@ -7903,12 +8017,6 @@
       "condition": "new"
     },
     {
-      "name": "Odyssey Black Edition2027 Honda",
-      "vin": "5FNRL6H08VB500695",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/728c6b122c00.html",
-      "condition": "new"
-    },
-    {
       "name": "Odyssey Touring2027 Honda",
       "vin": "5FNRL6H85VB500577",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/0d53656f588d.html",
@@ -7930,12 +8038,6 @@
       "name": "Odyssey Black Edition2027 Honda",
       "vin": "5FNRL6H0XVB500696",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/40ad800ecbaa.html",
-      "condition": "new"
-    },
-    {
-      "name": "Odyssey Sport-L2027 Honda",
-      "vin": "5FNRL6H70VB500073",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/33e7f4dc7e42.html",
       "condition": "new"
     },
     {
@@ -7970,12 +8072,6 @@
     },
     {
       "name": "Odyssey Sport-L2027 Honda",
-      "vin": "5FNRL6H75VB500733",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/a86eddd1c90e.html",
-      "condition": "new"
-    },
-    {
-      "name": "Odyssey Sport-L2027 Honda",
       "vin": "5FNRL6H74VB500738",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/fa0f17323a41.html",
       "condition": "new"
@@ -7999,12 +8095,6 @@
       "condition": "new"
     },
     {
-      "name": "Odyssey Touring2027 Honda",
-      "vin": "5FNRL6H81VB500611",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/63de7237d87d.html",
-      "condition": "new"
-    },
-    {
       "name": "Odyssey Black Edition2027 Honda",
       "vin": "5FNRL6H06VB501103",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/7c3355c0c384.html",
@@ -8014,6 +8104,12 @@
       "name": "Odyssey Touring2027 Honda",
       "vin": "5FNRL6H85VB501230",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/aef60ec67a40.html",
+      "condition": "new"
+    },
+    {
+      "name": "Odyssey Sport-L2027 Honda",
+      "vin": "5FNRL6H79VB500993",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/2846e55f8edb.html",
       "condition": "new"
     },
     {
@@ -8035,18 +8131,6 @@
       "condition": "new"
     },
     {
-      "name": "Passport TRAILSPORT TOURING2026 Honda",
-      "vin": "5FNYF9H83TB508856",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/de38b30c43cd.html",
-      "condition": "new"
-    },
-    {
-      "name": "Passport TRAILSPORT TOURING BLACKOUT2026 Honda",
-      "vin": "5FNYF9H88TB508559",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/dd9701b57d41.html",
-      "condition": "new"
-    },
-    {
       "name": "Passport TRAILSPORT TOURING BLACKOUT2026 Honda",
       "vin": "5FNYF9H83TB508761",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/1aa60dfe7169.html",
@@ -8054,14 +8138,44 @@
     },
     {
       "name": "Passport Trailsport Touring2027 Honda",
-      "vin": "5FNYF9H80VB500359",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/7584651214d4.html",
+      "vin": "5FNYF9H83VB500730",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/17e813b5573f.html",
+      "condition": "new"
+    },
+    {
+      "name": "Passport Trailsport Blackout2027 Honda",
+      "vin": "5FNYF9H55VB500301",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/35a4e0fe97f2.html",
       "condition": "new"
     },
     {
       "name": "Passport Trailsport Touring2027 Honda",
-      "vin": "5FNYF9H87VB500603",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/737f19624a5f.html",
+      "vin": "5FNYF9H8XVB500398",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/64c47ba4d319.html",
+      "condition": "new"
+    },
+    {
+      "name": "Passport Trailsport Touring2027 Honda",
+      "vin": "5FNYF9H87VB500259",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/366c3fe47a95.html",
+      "condition": "new"
+    },
+    {
+      "name": "Passport Trailsport2027 Honda",
+      "vin": "5FNYF9H53VB500491",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/c91f665873e4.html",
+      "condition": "new"
+    },
+    {
+      "name": "Passport Trailsport2027 Honda",
+      "vin": "5FNYF9H54VB500497",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/d830143a9c50.html",
+      "condition": "new"
+    },
+    {
+      "name": "Passport Trailsport Touring2027 Honda",
+      "vin": "5FNYF9H87VB500178",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/2f1f6e2d390a.html",
       "condition": "new"
     },
     {
@@ -8071,21 +8185,9 @@
       "condition": "new"
     },
     {
-      "name": "Pilot BLACK EDITION2026 Honda",
-      "vin": "5FNYG1H95TB502676",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/86ad4d70920a.html",
-      "condition": "new"
-    },
-    {
-      "name": "Pilot BLACK EDITION2026 Honda",
-      "vin": "5FNYG1H93TB502658",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/c19b7def4711.html",
-      "condition": "new"
-    },
-    {
       "name": "Pilot TOURING2026 Honda",
-      "vin": "5FNYG1H73TB504117",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/be7bf8321264.html",
+      "vin": "5FNYG1H73TB504988",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/ac677a066758.html",
       "condition": "new"
     },
     {
@@ -8101,21 +8203,9 @@
       "condition": "new"
     },
     {
-      "name": "Pilot TRAILSPORT2026 Honda",
-      "vin": "5FNYG1H61TB505645",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/e729aada587d.html",
-      "condition": "new"
-    },
-    {
       "name": "Pilot BLACK EDITION2026 Honda",
       "vin": "5FNYG1H93TB505348",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/2b53dca6bc19.html",
-      "condition": "new"
-    },
-    {
-      "name": "Pilot EX-L2026 Honda",
-      "vin": "5FNYG1H4XTB506100",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/dfa3070f272d.html",
       "condition": "new"
     },
     {
@@ -8149,15 +8239,21 @@
       "condition": "new"
     },
     {
-      "name": "Pilot TRAILSPORT2026 Honda",
-      "vin": "5FNYG1H67TB506637",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/71835cc69dc0.html",
+      "name": "Pilot BLACK EDITION2026 Honda",
+      "vin": "5FNYG1H97TB506423",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/45d86e106521.html",
       "condition": "new"
     },
     {
-      "name": "Pilot BLACK EDITION2026 Honda",
-      "vin": "5FNYG1H94TB506699",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/02bd2fe62767.html",
+      "name": "Pilot TRAILSPORT2026 Honda",
+      "vin": "5FNYG1H67TB506637",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/cf59773c87e6.html",
+      "condition": "new"
+    },
+    {
+      "name": "Pilot TRAILSPORT2026 Honda",
+      "vin": "5FNYG1H6XTB505031",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/6f1293da19c7.html",
       "condition": "new"
     },
     {
@@ -8174,8 +8270,20 @@
     },
     {
       "name": "Ridgeline Black Edition2026 Honda",
-      "vin": "5FPYK3F82TB503120",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/99d33bcf150a.html",
+      "vin": "5FPYK3F8XTB503317",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/55d7454f72a5.html",
+      "condition": "new"
+    },
+    {
+      "name": "Ridgeline Trailsport2026 Honda",
+      "vin": "5FPYK3F68TB503427",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/9e54131e1526.html",
+      "condition": "new"
+    },
+    {
+      "name": "Ridgeline Trailsport2026 Honda",
+      "vin": "5FPYK3F61TB503656",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/new/77a41941b52d.html",
       "condition": "new"
     }
   ]

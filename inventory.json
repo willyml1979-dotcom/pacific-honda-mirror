@@ -1,7 +1,7 @@
 {
   "dealership": "Pacific Honda",
-  "generated_at": "2026-12-10T13:16:16",
-  "vehicle_count": 1367,
+  "generated_at": "2026-12-10T23:19:49",
+  "vehicle_count": 1383,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -27,6 +27,12 @@
       "name": "Integra Type S 6MT2024 Acura",
       "vin": "19UDE5G92RA800425",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/50b2ddc411cd.html",
+      "condition": "used"
+    },
+    {
+      "name": "Integra Elite A-Spec CVT2024 Acura",
+      "vin": "19UDE4H62RA800293",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/b4b65d4325de.html",
       "condition": "used"
     },
     {
@@ -81,12 +87,6 @@
       "name": "MDX SH-AWD at A-Spec2022 Acura",
       "vin": "5J8YE1H08NL805296",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/be7568c1e368.html",
-      "condition": "used"
-    },
-    {
-      "name": "MDX Type S2023 Acura",
-      "vin": "5J8YD8H86PL800070",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/acbbdefa6e57.html",
       "condition": "used"
     },
     {
@@ -239,12 +239,6 @@
       "name": "RDX A-Spec AWD2025 Acura",
       "vin": "5J8TC2H69SL803014",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/550fc0241b31.html",
-      "condition": "used"
-    },
-    {
-      "name": "RDX A-Spec SH-AWD2025 Acura",
-      "vin": "5J8TC2H66SL800555",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/b94b5d631c81.html",
       "condition": "used"
     },
     {
@@ -466,12 +460,6 @@
       "condition": "used"
     },
     {
-      "name": "S5 3.0T Technik quattro 8sp Tiptronic Cpe2020 Audi",
-      "vin": "WAUR4AF51LA002484",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/d2f2001561ff.html",
-      "condition": "used"
-    },
-    {
       "name": "S6 2.9T quattro Ultra Tiptronic2021 Audi",
       "vin": "WAUDFBF25MN060334",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/bca18d8cbdf9.html",
@@ -493,6 +481,12 @@
       "name": "SQ6 e-tron quattro Technik2025 Audi",
       "vin": "WA135BGF3SA029701",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/e776084c89a5.html",
+      "condition": "used"
+    },
+    {
+      "name": "SQ7 4.0T quattro 8sp Tiptronic2020 Audi",
+      "vin": "WA1AWAF75LD008499",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/0b5575fe51d1.html",
       "condition": "used"
     },
     {
@@ -628,6 +622,12 @@
       "condition": "used"
     },
     {
+      "name": "i4 xDrive40 Gran Coupe w/Premium Essential Package2025 BMW",
+      "vin": "WBY43HD09SFV36140",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/d757303ac60c.html",
+      "condition": "used"
+    },
+    {
       "name": "i4 eDrive40 Gran Coupe2026 BMW",
       "vin": "WBY63HD02TFW08130",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/47ef6ab6bb4e.html",
@@ -649,6 +649,12 @@
       "name": "iX xDrive502022 BMW",
       "vin": "WB523CF08NCK57658",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/721e8763f1fd.html",
+      "condition": "used"
+    },
+    {
+      "name": "iX xDrive50 w/Premium Enhanced & Sport Package2022 BMW",
+      "vin": "WB523CF06NCK84471",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/662ce382087a.html",
       "condition": "used"
     },
     {
@@ -764,6 +770,12 @@
       "condition": "used"
     },
     {
+      "name": "X1 xDrive28i2023 BMW",
+      "vin": "WBX73EF03P5X75337",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/75d33491e4e3.html",
+      "condition": "used"
+    },
+    {
       "name": "X1 M35i xDrive2024 BMW",
       "vin": "WBX13EF03R5021685",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/cf59426b82bf.html",
@@ -838,6 +850,12 @@
       "condition": "used"
     },
     {
+      "name": "Z4 M40i Roadster2023 BMW",
+      "vin": "WBAHF9C03PWY17260",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/aa69e159cd07.html",
+      "condition": "used"
+    },
+    {
       "name": "Verano Sedan2015 Buick",
       "vin": "1G4PR5SK0F4182196",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/51b157be591f.html",
@@ -858,12 +876,6 @@
       "condition": "used"
     },
     {
-      "name": "Escalade Platinum2016 Cadillac",
-      "vin": "1GYS4DKJ8GR250113",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/1dd94a757deb.html",
-      "condition": "used"
-    },
-    {
       "name": "Escalade ESV Luxury2017 Cadillac",
       "vin": "1GYS4HKJ8HR381759",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/215c3320145d.html",
@@ -879,6 +891,12 @@
       "name": "Escalade 4WD Sport2024 Cadillac",
       "vin": "1GYS4EKT6RR302719",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/f2cfc011ec4e.html",
+      "condition": "used"
+    },
+    {
+      "name": "Escalade 4WD Sport2025 Cadillac",
+      "vin": "1GYS9FRL2SR195106",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/f659ebdf6a18.html",
       "condition": "used"
     },
     {
@@ -1182,12 +1200,6 @@
       "condition": "used"
     },
     {
-      "name": "F350 4x4 - Chassis Crew SRW XL 179 WB2022 Ford",
-      "vin": "1FD8W3FT8NEE47525",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/d125e4a2133c.html",
-      "condition": "used"
-    },
-    {
       "name": "F350 4x4 - Crew Cab SRW Lariat - 160 WB2022 Ford",
       "vin": "1FT8W3BT3NEC03906",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/dbacdfe5a874.html",
@@ -1444,27 +1456,27 @@
       "condition": "used"
     },
     {
+      "name": "Civic Hatchback Sport Touring HS 6MT2018 Honda",
+      "vin": "SHHFK7G91JU302822",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/07c40f6e7b4d.html",
+      "condition": "used"
+    },
+    {
+      "name": "Civic Sedan SE CVT2018 Honda",
+      "vin": "2HGFC2F64JH024423",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/a7b95ac6d19a.html",
+      "condition": "used"
+    },
+    {
       "name": "Civic Sedan LX CVT2020 Honda",
       "vin": "2HGFC2F50LH002011",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/a8d34a7c106b.html",
       "condition": "used"
     },
     {
-      "name": "Civic Sedan EX CVT2022 Honda",
-      "vin": "2HGFE2F39NH130291",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/e451669acf49.html",
-      "condition": "used"
-    },
-    {
       "name": "Civic Sedan Sport CVT2024 Honda",
       "vin": "2HGFE2F51RH113105",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/7bb4704e8e35.html",
-      "condition": "used"
-    },
-    {
-      "name": "Civic Type R2024 Honda",
-      "vin": "JHMFL5G49RX800144",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/e28d0fa1a4b6.html",
       "condition": "used"
     },
     {
@@ -1511,8 +1523,8 @@
     },
     {
       "name": "CR-V Hybrid EX-L AWD2025 Honda",
-      "vin": "2HKRS6H73SH201726",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/0987fa9c4e02.html",
+      "vin": "2HKRS6H70SH213364",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/99f39d0c9219.html",
       "condition": "used"
     },
     {
@@ -1555,12 +1567,6 @@
       "name": "CR-V LX 4WD2021 Honda",
       "vin": "2HKRW2H29MH230085",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/851c0a9b3481.html",
-      "condition": "used"
-    },
-    {
-      "name": "CR-V LX 4WD2021 Honda",
-      "vin": "2HKRW2H21MH202328",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/862fe2c86249.html",
       "condition": "used"
     },
     {
@@ -1622,12 +1628,6 @@
       "name": "HR-V LX 2WD2023 Honda",
       "vin": "3CZRZ1H34PM100959",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/0497f863355b.html",
-      "condition": "used"
-    },
-    {
-      "name": "HR-V LX 2WD2023 Honda",
-      "vin": "3CZRZ1H30PM100845",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/0a863856ea32.html",
       "condition": "used"
     },
     {
@@ -1723,6 +1723,12 @@
       "condition": "used"
     },
     {
+      "name": "Pilot V6 EXL NAVI 6AT AWD2017 Honda",
+      "vin": "5FNYF6H7XHB506888",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/2598f92b030c.html",
+      "condition": "used"
+    },
+    {
       "name": "Pilot EX HS 6AT2019 Honda",
       "vin": "5FNYF6H30KB506449",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/30e38231b105.html",
@@ -1777,6 +1783,12 @@
       "condition": "used"
     },
     {
+      "name": "Elantra GT Sport DCT2018 Hyundai",
+      "vin": "KMHH35LEXJU035178",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/242cf7b3905a.html",
+      "condition": "used"
+    },
+    {
       "name": "Elantra Hybrid Luxury2023 Hyundai",
       "vin": "KMHLN4AJ0PU036900",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/74aa4fc787a5.html",
@@ -1819,15 +1831,15 @@
       "condition": "used"
     },
     {
-      "name": "IONIQ 6 Preferred AWD Long Range w/Ultimate Pkg2025 Hyundai",
-      "vin": "KMHM54AC1SA102791",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/ba161494e6a2.html",
+      "name": "IONIQ 5 Preferred AWD Long Range w/Ultimate Pkg2024 Hyundai",
+      "vin": "KM8KRDDF8RU281213",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/f72314c65458.html",
       "condition": "used"
     },
     {
-      "name": "Kona 2.0L AWD Preferred2019 Hyundai",
-      "vin": "KM8K2CAA9KU218747",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/f8c86734aed7.html",
+      "name": "IONIQ 6 Preferred AWD Long Range w/Ultimate Pkg2025 Hyundai",
+      "vin": "KMHM54AC1SA102791",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/ba161494e6a2.html",
       "condition": "used"
     },
     {
@@ -1867,12 +1879,6 @@
       "condition": "used",
       "price": 12700.0,
       "price_currency": "CAD"
-    },
-    {
-      "name": "Santa Fe Ultimate Calligraphy AWD 2.5T2021 Hyundai",
-      "vin": "5NMS5DAL4MH326903",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/03620da2a19f.html",
-      "condition": "used"
     },
     {
       "name": "Santa Fe 2.5T Ultimate Calligraphy AWD 6-Pass2024 Hyundai",
@@ -1995,6 +2001,12 @@
       "condition": "used"
     },
     {
+      "name": "F-PACE 30t AWD 300 Sport2020 Jaguar",
+      "vin": "SADCN2GX1LA635955",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/d6dd2947e523.html",
+      "condition": "used"
+    },
+    {
       "name": "F-PACE P575 SVR 575 Edition Auto2025 Jaguar",
       "vin": "SADCZ2FE6SA752126",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/0d3603f47271.html",
@@ -2007,6 +2019,12 @@
       "condition": "used"
     },
     {
+      "name": "XF P 300 R-Dynamic SE2024 Jaguar",
+      "vin": "SAJBL4GX2RCY95546",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/e477434353a8.html",
+      "condition": "used"
+    },
+    {
       "name": "Gladiator 4x4 Rubicon2023 Jeep",
       "vin": "1C6JJTBM8PL584201",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/2ce77ecfe7b1.html",
@@ -2016,12 +2034,6 @@
       "name": "GRAND CHEROKEE LIMITED 4x42017 Jeep",
       "vin": "1C4RJFBT4HC905432",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/70c21725fcb0.html",
-      "condition": "used"
-    },
-    {
-      "name": "Grand Cherokee 4xe w/Luxury Tech Group II2023 Jeep",
-      "vin": "1C4RJYB66P8800706",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/fae153f3fe17.html",
       "condition": "used"
     },
     {
@@ -2124,6 +2136,12 @@
       "name": "Sportage SX Turbo2018 Kia",
       "vin": "KNDPRCA64J7380901",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/629b4f4dcc0c.html",
+      "condition": "used"
+    },
+    {
+      "name": "Telluride SX Limited AWD2023 Kia",
+      "vin": "5XYP5DGC8PG384539",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/95801dea8ae2.html",
       "condition": "used"
     },
     {
@@ -2235,12 +2253,6 @@
       "condition": "used"
     },
     {
-      "name": "Discovery HSE Luxury2017 Land Rover",
-      "vin": "SALRHBBV5HA016925",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/4b7fb9c6e8b0.html",
-      "condition": "used"
-    },
-    {
       "name": "Discovery Diesel Td6 HSE2018 Land Rover",
       "vin": "SALRR2RKXJA057307",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/6c43ce05b1da.html",
@@ -2286,12 +2298,6 @@
       "name": "Range Rover Evoque 237hp HSE DYNAMIC2018 Land Rover",
       "vin": "SALVD2RX3JH299890",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/24ca522f9ef3.html",
-      "condition": "used"
-    },
-    {
-      "name": "Range Rover Evoque P250 R-Dynamic SE2021 Land Rover",
-      "vin": "SALZL2FX9MH152888",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/5b997004a246.html",
       "condition": "used"
     },
     {
@@ -2348,6 +2354,12 @@
       "name": "Range Rover Sport V8 Supercharged Autobiography Dynamic (2)2019 Land Rover",
       "vin": "SALWV2RE5KA875974",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/47937546414d.html",
+      "condition": "used"
+    },
+    {
+      "name": "Range Rover Sport V8 Supercharged HSE Dynamic2020 Land Rover",
+      "vin": "SALWR2SE8LA890954",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/712c1bbe9082.html",
       "condition": "used"
     },
     {
@@ -2471,6 +2483,12 @@
       "condition": "used"
     },
     {
+      "name": "Range Rover Sport P400 Dynamic SE2026 Land Rover",
+      "vin": "SAL1L9FUXTA624731",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/b8ea45712359.html",
+      "condition": "used"
+    },
+    {
       "name": "Range Rover Velar P380 HSE R-Dynamic2019 Land Rover",
       "vin": "SALYM2EV3KA783005",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/a6b41b51472e.html",
@@ -2562,8 +2580,8 @@
     },
     {
       "name": "Range Rover 5.0L V8 Supercharged P525 Westminster SWB2021 Land Rover",
-      "vin": "SALGS2SE3MA421894",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/3c12a4cc10a7.html",
+      "vin": "SALGS2SE9MA420135",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/ad4ed6a93a53.html",
       "condition": "used"
     },
     {
@@ -2603,6 +2621,18 @@
       "condition": "used",
       "price": 21995.0,
       "price_currency": "CAD"
+    },
+    {
+      "name": "ES 3502016 Lexus",
+      "vin": "JTHBK1GGXG2226698",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/8d045bc11cbd.html",
+      "condition": "used"
+    },
+    {
+      "name": "ESh 300h w/Ultra Luxury Package2019 Lexus",
+      "vin": "JTHB21B13K2019551",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/72c623b3641e.html",
+      "condition": "used"
     },
     {
       "name": "ESh ES 300h2021 Lexus",
@@ -2769,12 +2799,6 @@
       "condition": "used"
     },
     {
-      "name": "Levante S2017 Maserati",
-      "vin": "ZN661YUL3HX245645",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/2a2963152795.html",
-      "condition": "used"
-    },
-    {
       "name": "Quattroporte S Q4 GranLusso2017 Maserati",
       "vin": "ZAM56RRL7H1197479",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/6eb0e9926383.html",
@@ -2784,6 +2808,12 @@
       "name": "CX-3 GX AWD at2016 Mazda",
       "vin": "JM1DKBC71G0115135",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/b0c74a72fa5e.html",
+      "condition": "used"
+    },
+    {
+      "name": "CX-3 GS AWD at2016 Mazda",
+      "vin": "JM1DKBC76G0121660",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/4f83164138d1.html",
       "condition": "used"
     },
     {
@@ -2825,6 +2855,12 @@
       "condition": "used"
     },
     {
+      "name": "CX-70 PHEV GS-L AWD2025 Mazda",
+      "vin": "JM3KJCHA4S1107495",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/9173b677aa38.html",
+      "condition": "used"
+    },
+    {
       "name": "CX-9 GS-L AWD2021 Mazda",
       "vin": "JM3TCBCY7M0452803",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/c919d409b257.html",
@@ -2859,6 +2895,14 @@
       "vin": "JM1BPBMM7S1793694",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/7866145087ad.html",
       "condition": "used"
+    },
+    {
+      "name": "3 GS-SKY2014 Mazda",
+      "vin": "3MZBM1V74EM107207",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/b3502ed05e2b.html",
+      "condition": "used",
+      "price": 9999.0,
+      "price_currency": "CAD"
     },
     {
       "name": "3 GS2025 Mazda",
@@ -2915,6 +2959,14 @@
       "condition": "used"
     },
     {
+      "name": "B250 Sports Tourer2013 Mercedes-Benz",
+      "vin": "WDDMH4EB2DJ151049",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/e62a5cefc9ff.html",
+      "condition": "used",
+      "price": 11888.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "B250 Sports Tourer2016 Mercedes-Benz",
       "vin": "WDDMH4GB2GJ389064",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/9a57757befb8.html",
@@ -2942,6 +2994,18 @@
       "name": "C300 4MATIC Cabriolet2018 Mercedes-Benz",
       "vin": "WDDWK4KB1JF602288",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/925c2a8d3428.html",
+      "condition": "used"
+    },
+    {
+      "name": "C300 4MATIC Wagon2018 Mercedes-Benz",
+      "vin": "WDDWH4KB4JF606771",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/736bf8121a86.html",
+      "condition": "used"
+    },
+    {
+      "name": "C300 4MATIC Sedan2019 Mercedes-Benz",
+      "vin": "55SWF8EB6KU319780",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/2baa1589baea.html",
       "condition": "used"
     },
     {
@@ -2984,12 +3048,6 @@
       "name": "C300 4MATIC Sedan2023 Mercedes-Benz",
       "vin": "W1KAF4HB7PR082708",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/90d6d2e14ea6.html",
-      "condition": "used"
-    },
-    {
-      "name": "C300 4MATIC Sedan2023 Mercedes-Benz",
-      "vin": "W1KAF4HB6PR086622",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/45b0c5a10b66.html",
       "condition": "used"
     },
     {
@@ -3117,6 +3175,12 @@
       "condition": "used"
     },
     {
+      "name": "CLA35 AMG 4MATIC Coupe2023 Mercedes-Benz",
+      "vin": "W1K5J5BB5PN379062",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/0bc75c6d993d.html",
+      "condition": "used"
+    },
+    {
       "name": "CLE300 4MATIC Cabriolet2024 Mercedes-Benz",
       "vin": "W1KMK4HB0RF040166",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/5de135aa8e0c.html",
@@ -3159,14 +3223,6 @@
       "condition": "used"
     },
     {
-      "name": "CLK63 AMG Coupe2007 Mercedes-Benz",
-      "vin": "WDB2093771F222301",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/4a25393aa94b.html",
-      "condition": "used",
-      "price": 46995.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "CLS450 4MATIC Coupe2019 Mercedes-Benz",
       "vin": "WDD2J5KB7KA011274",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/19504e58cdba.html",
@@ -3187,6 +3243,12 @@
       "condition": "used"
     },
     {
+      "name": "E350 4MATIC Sedan2023 Mercedes-Benz",
+      "vin": "W1KZF8EB8PB157648",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/5020e1ba70f6.html",
+      "condition": "used"
+    },
+    {
       "name": "E350 4MATIC Sedan2025 Mercedes-Benz",
       "vin": "W1KLF4HB3SA148042",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/8c07739f91ea.html",
@@ -3196,12 +3258,6 @@
       "name": "E350 4MATIC Sedan2025 Mercedes-Benz",
       "vin": "W1KLF4HB9SA130337",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/c2941c54c540.html",
-      "condition": "used"
-    },
-    {
-      "name": "E400 4MATIC Coupe2018 Mercedes-Benz",
-      "vin": "WDD1J6GB2JF008682",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/bdebb9d21680.html",
       "condition": "used"
     },
     {
@@ -3325,15 +3381,33 @@
       "condition": "used"
     },
     {
+      "name": "EQE500 4MATIC Sedan2023 Mercedes-Benz",
+      "vin": "W1KEG2CBXPF021283",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/46db65d2bfaf.html",
+      "condition": "used"
+    },
+    {
       "name": "EQS AMG 4MATIC+ Sedan2023 Mercedes-Benz",
       "vin": "W1KCG5FB4PA040879",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/a74bf943d20b.html",
       "condition": "used"
     },
     {
+      "name": "EQS450 SUV (BEV)2023 Mercedes-Benz",
+      "vin": "4JGDM2EB2PA021573",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/f4c1ab1c78d5.html",
+      "condition": "used"
+    },
+    {
       "name": "EQS580 4MATIC Sedan2023 Mercedes-Benz",
       "vin": "W1KCG4EB6PA038580",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/e7d26b312ea7.html",
+      "condition": "used"
+    },
+    {
+      "name": "EQS580 4MATIC Sedan2023 Mercedes-Benz",
+      "vin": "W1KCG4EB2PA040598",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/89733c130215.html",
       "condition": "used"
     },
     {
@@ -3355,15 +3429,15 @@
       "condition": "used"
     },
     {
-      "name": "G550 SUV2022 Mercedes-Benz",
-      "vin": "W1NYC6BJ2NX443261",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/635b1e4208e3.html",
-      "condition": "used"
-    },
-    {
       "name": "G580e SUV2025 Mercedes-Benz",
       "vin": "W1NWM0AB0SX013042",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/9cc5253ddc0a.html",
+      "condition": "used"
+    },
+    {
+      "name": "G63 AMG SUV2019 Mercedes-Benz",
+      "vin": "WDCYC7HJ8KX311583",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/08081831e181.html",
       "condition": "used"
     },
     {
@@ -3549,12 +3623,6 @@
       "condition": "used"
     },
     {
-      "name": "GLB250 4MATIC SUV2023 Mercedes-Benz",
-      "vin": "W1N4M4HB9PW311266",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/e792d9697d33.html",
-      "condition": "used"
-    },
-    {
       "name": "GLB250 4MATIC SUV2025 Mercedes-Benz",
       "vin": "W1N4M4HB8SW418866",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/185deddc55ef.html",
@@ -3570,12 +3638,6 @@
       "name": "GLB250 4MATIC SUV2025 Mercedes-Benz",
       "vin": "W1N4M4HB3SW401764",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/c6c3b91824e3.html",
-      "condition": "used"
-    },
-    {
-      "name": "GLB35 AMG 4MATIC SUV2022 Mercedes-Benz",
-      "vin": "W1N4M5BB8NW258216",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/d1f1718d44ea.html",
       "condition": "used"
     },
     {
@@ -3606,12 +3668,6 @@
       "name": "GLC300 4MATIC SUV2021 Mercedes-Benz",
       "vin": "W1N0G8EB9MV282113",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/4205984d01ce.html",
-      "condition": "used"
-    },
-    {
-      "name": "GLC300 4MATIC SUV2021 Mercedes-Benz",
-      "vin": "W1N0G8EB7MV319787",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/d248d9e0340e.html",
       "condition": "used"
     },
     {
@@ -3783,6 +3839,12 @@
       "condition": "used"
     },
     {
+      "name": "GLC300 4MATIC Coupe2023 Mercedes-Benz",
+      "vin": "W1N0J8EB8PG152351",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/d1878e9517ce.html",
+      "condition": "used"
+    },
+    {
       "name": "GLC300 4MATIC SUV2024 Mercedes-Benz",
       "vin": "W1NKM4HB8RF178879",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/76e69002ed05.html",
@@ -3831,6 +3893,18 @@
       "condition": "used"
     },
     {
+      "name": "GLC300 4MATIC SUV2026 Mercedes-Benz",
+      "vin": "W1NKM4HB6TF512902",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/7f0406873003.html",
+      "condition": "used"
+    },
+    {
+      "name": "GLC300 4MATIC SUV2026 Mercedes-Benz",
+      "vin": "W1NKM4HB7TF431777",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/300876496619.html",
+      "condition": "used"
+    },
+    {
       "name": "GLC350e 4MATIC SUV2020 Mercedes-Benz",
       "vin": "W1N0G5DB2LV252806",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/1ebc2d099618.html",
@@ -3864,6 +3938,12 @@
       "name": "GLC43 AMG 4MATIC SUV2022 Mercedes-Benz",
       "vin": "W1N0G6EB9NG070922",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/7a2da92a83e4.html",
+      "condition": "used"
+    },
+    {
+      "name": "GLC43 AMG 4MATIC SUV2022 Mercedes-Benz",
+      "vin": "W1N0G6EB2NV364741",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/e7324dfc4d16.html",
       "condition": "used"
     },
     {
@@ -3903,12 +3983,6 @@
       "condition": "used"
     },
     {
-      "name": "GLE350 4MATIC SUV2022 Mercedes-Benz",
-      "vin": "4JGFB4KB0NA700110",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/9f2b6c4690c8.html",
-      "condition": "used"
-    },
-    {
       "name": "GLE350 4MATIC SUV2024 Mercedes-Benz",
       "vin": "4JGFB4FB0RA987951",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/0c42eaf823da.html",
@@ -3942,12 +4016,6 @@
       "name": "GLE400 4MATIC SUV2018 Mercedes-Benz",
       "vin": "4JGDA5GB3JB016813",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/804b5ee66830.html",
-      "condition": "used"
-    },
-    {
-      "name": "GLE400 4MATIC SUV2018 Mercedes-Benz",
-      "vin": "4JGDA5GB5JB123832",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/2984f69186a6.html",
       "condition": "used"
     },
     {
@@ -3994,8 +4062,14 @@
     },
     {
       "name": "GLE450 4MATIC SUV2023 Mercedes-Benz",
-      "vin": "4JGFB5KB6PA938391",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/a81e18200dfd.html",
+      "vin": "4JGFB5KB3PA955973",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/603a1cc6ba8f.html",
+      "condition": "used"
+    },
+    {
+      "name": "GLE450 4MATIC SUV2023 Mercedes-Benz",
+      "vin": "4JGFB5KB3PA946710",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/5c858a1c1d57.html",
       "condition": "used"
     },
     {
@@ -4065,6 +4139,12 @@
       "condition": "used"
     },
     {
+      "name": "GLE53 4MATIC+ SUV2021 Mercedes-Benz",
+      "vin": "4JGFB6BB6MA510273",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/856e1b923543.html",
+      "condition": "used"
+    },
+    {
       "name": "GLE53 4MATIC2022 Mercedes-Benz",
       "vin": "4JGFB6BB2NA622733",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/fa9947d7fb93.html",
@@ -4098,6 +4178,12 @@
       "name": "GLE580 4MATIC SUV2026 Mercedes-Benz",
       "vin": "4JGFB8FB3TB577671",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/5cef552d1533.html",
+      "condition": "used"
+    },
+    {
+      "name": "GLE63 S 4MATIC+ SUV2021 Mercedes-Benz",
+      "vin": "4JGFB8KB4MA539556",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/aad085c8aa09.html",
       "condition": "used"
     },
     {
@@ -4226,6 +4312,12 @@
       "name": "S63 AMG 4MATIC+ Sedan2018 Mercedes-Benz",
       "vin": "WDDUG8JB5JA380661",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/89747358fc4e.html",
+      "condition": "used"
+    },
+    {
+      "name": "S63 AMG 4MATIC+ Sedan2018 Mercedes-Benz",
+      "vin": "WDDUG8JB2JA365616",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/fe9e66bcc0e9.html",
       "condition": "used"
     },
     {
@@ -4404,12 +4496,6 @@
     },
     {
       "name": "Frontier Crew Cab PRO-4X 4x4 at2023 Nissan",
-      "vin": "1N6ED1EK7PN612832",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/d621be7f51ec.html",
-      "condition": "used"
-    },
-    {
-      "name": "Frontier Crew Cab PRO-4X 4x4 at2023 Nissan",
       "vin": "1N6ED1EK3PN601925",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/323c2f64d90b.html",
       "condition": "used"
@@ -4554,14 +4640,6 @@
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/6a867094d252.html",
       "condition": "used",
       "price": 7999.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Rogue S AWD CVT2013 Nissan",
-      "vin": "JN8AS5MV7DW147599",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/705c5f78ec46.html",
-      "condition": "used",
-      "price": 9999.0,
       "price_currency": "CAD"
     },
     {
@@ -4831,14 +4909,6 @@
       "condition": "used"
     },
     {
-      "name": "Pre-Owned Inventoryat North Shore Honda",
-      "vin": "2HKRS6H99TH207114",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/93e24fa00cd2.html",
-      "condition": "used",
-      "price": 42888.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Panamera 4 e-Hybrid AWD2025 Porsche",
       "vin": "WP0AE2YA0SL046086",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/a651479be422.html",
@@ -5016,12 +5086,6 @@
     },
     {
       "name": "Crosstrek Onyx CVT2024 Subaru",
-      "vin": "JF2GUHFC0RH386731",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/08e71666e4d8.html",
-      "condition": "used"
-    },
-    {
-      "name": "Crosstrek Onyx CVT2024 Subaru",
       "vin": "JF2GUHFC2RH286338",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/9a5f8710148e.html",
       "condition": "used"
@@ -5105,6 +5169,12 @@
       "condition": "used"
     },
     {
+      "name": "Forester Limited w/ Eyesight CVT2019 Subaru",
+      "vin": "JF2SKEUC4KH425876",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/1892bb3ababa.html",
+      "condition": "used"
+    },
+    {
       "name": "Forester Sport CVT2021 Subaru",
       "vin": "JF2SKEMC5MH472384",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/cb345a32545f.html",
@@ -5150,6 +5220,12 @@
       "name": "Forester Convenience 2.5L CVT2025 Subaru",
       "vin": "JF2SLDAC6SH565309",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/e6d16782850c.html",
+      "condition": "used"
+    },
+    {
+      "name": "Forester Sport 2.5L CVT2025 Subaru",
+      "vin": "JF2SLDHC9SH485699",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/289be2afc2cb.html",
       "condition": "used"
     },
     {
@@ -5397,9 +5473,9 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Outback 3.6R Limited w/ Technology at2016 Subaru",
-      "vin": "4S4BSFNC7G3212228",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/d801b5811de1.html",
+      "name": "Outback 3.6R Limited at2019 Subaru",
+      "vin": "4S4BSFNC2K3218365",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/7b2eabdd0303.html",
       "condition": "used"
     },
     {
@@ -5507,6 +5583,12 @@
       "condition": "used"
     },
     {
+      "name": "Model X Plaid2022 Tesla",
+      "vin": "7SAXCBE63NF345856",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/02c3b8c3327e.html",
+      "condition": "used"
+    },
+    {
       "name": "Model X Plaid2023 Tesla",
       "vin": "7SAXCBE63PF373093",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/061e86b04036.html",
@@ -5553,14 +5635,6 @@
       "vin": "JTEVB5BR2S5021202",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/379384d58a9c.html",
       "condition": "used"
-    },
-    {
-      "name": "Pre-Owned Inventoryat North Shore Honda",
-      "vin": "2HKRS6H99TH207114",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/63f23afa6cac.html",
-      "condition": "used",
-      "price": 42888.0,
-      "price_currency": "CAD"
     },
     {
       "name": "4Runner SR5 V6 5A2018 Toyota",
@@ -5611,6 +5685,12 @@
       "condition": "used"
     },
     {
+      "name": "4Runner2023 Toyota",
+      "vin": "JTERU5JR8P6105068",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/ce469eccd8c3.html",
+      "condition": "used"
+    },
+    {
       "name": "bZ4X XLE AWD2023 Toyota",
       "vin": "JTMABACA5PA040264",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/ad9455722e6a.html",
@@ -5653,12 +5733,6 @@
       "condition": "used"
     },
     {
-      "name": "Corolla LE CVT2022 Toyota",
-      "vin": "5YFBPMBE2NP277640",
-      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/a1b79d0458e0.html",
-      "condition": "used"
-    },
-    {
       "name": "Grand Highlander Hyb rid XLE AW2026 Toyota",
       "vin": "5TDACAB50TS114320",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/79a46eadce79.html",
@@ -5698,6 +5772,12 @@
       "name": "Land Cruiser 19582025 Toyota",
       "vin": "JTEABFAJ4SK025544",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/14ffb5da2074.html",
+      "condition": "used"
+    },
+    {
+      "name": "Land Cruiser 19582025 Toyota",
+      "vin": "JTEABFAJ4SK019095",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/06b811a6f19e.html",
       "condition": "used"
     },
     {
@@ -5877,6 +5957,12 @@
       "condition": "used"
     },
     {
+      "name": "Tundra Hybrid CrewMax Limited2024 Toyota",
+      "vin": "5TFWC5EC1RX005617",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/9e597599eebd.html",
+      "condition": "used"
+    },
+    {
       "name": "Tundra Hybrid CrewMax Limited2025 Toyota",
       "vin": "5TFWC5DB0SX094465",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/c2e0a72273a8.html",
@@ -5908,6 +5994,12 @@
       "name": "Atlas Cross Sport Execline 2.0 TSI 4MOTION2025 Volkswagen",
       "vin": "1V2FE2CA4SC213979",
       "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/1261b1920e86.html",
+      "condition": "used"
+    },
+    {
+      "name": "Atlas Comfortline 3.6L 8sp at w/Tip 4MOTION2018 Volkswagen",
+      "vin": "1V2LR2CA3JC572519",
+      "url": "https://willyml1979-dotcom.github.io/pacific-honda-mirror/used/3b4312641c50.html",
       "condition": "used"
     },
     {
